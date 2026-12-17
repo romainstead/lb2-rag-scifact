@@ -1,0 +1,12 @@
+.local/
+tmp/
+runs/
+mlflow/
+index/
+data/*
+!data/manifest.json
+report_figures/
+lr2-artifacts.zip
+lr2.bundle
+__pycache__/
+.venv/

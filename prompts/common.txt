@@ -1,0 +1,2 @@
+Classify the English scientific claim. Use SUPPORT if the available evidence supports the claim, CONTRADICT if it shows the claim is false, and NOINFO if there is insufficient evidence to determine either. Check quantities, populations, direction of effects, and qualifiers.
+Return one JSON object with exactly three keys: label, doc_id, sentences. The label must be SUPPORT, CONTRADICT, or NOINFO. For NOINFO use null for doc_id and [] for sentences.

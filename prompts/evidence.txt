@@ -1,0 +1,1 @@
+Base the verdict only on the supplied documents. Related information without support or contradiction warrants NOINFO. For SUPPORT or CONTRADICT, cite one supplied document using its doc_id as a string and use the original numbered sentences that together justify the verdict. Use only sentences from that document.

@@ -1,0 +1,1 @@
+Use your own scientific knowledge. Choose NOINFO when you cannot determine the verdict. For every verdict use null for doc_id and [] for sentences.
